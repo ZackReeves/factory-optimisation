@@ -1,0 +1,5 @@
+job_id,duration,compatible_machines
+J1,3,"M1|M2"
+J2,2,"M1|M2"
+J3,4,"M3"
+J4,3,"M3"
